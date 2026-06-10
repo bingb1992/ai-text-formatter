@@ -1,0 +1,22 @@
+# Go build output
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Binary output
+ai-text-formatter
+ai-text-formatter.exe
+
+# Build directories
+build/
+dist/
+bin/
+
+# Temporary files
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
